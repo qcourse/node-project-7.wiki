@@ -11,7 +11,7 @@
 ##1.Basic Auth
 ###安装
 ```
-$npm intall basicAuth
+$npm intall basic-auth
 ```
 ###介绍
 - basicAuth(req)将req.headers.authorization中解析出用户输入的用户名和密码。在http头部的auth信息表现为：“Basic [base64.encode.string]”（关于编码规则的一些信息可看：http://www.cnblogs.com/syfwhu/p/5125327.html）。
