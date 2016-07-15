@@ -6,6 +6,15 @@
 2. 部署API Gateway服务，访问项目1~6所有的API
 3. 增加安全验证机制，通过Basic Authentication才能访问所有的API
 
+代码结构：
+> 
+* config/authConfig.js 授权用户名单配置
+* config/proxyConfig.js 转发服务器信息配置
+* middlewares/basicAuth.js 授权验证处理
+* routes/index.js 路由配置
+* package.json 项目配置文件
+* server.js 请求处理
+
 ###本次课程要点：Auth；RESTful；微服务。
 
 ##1.Basic Auth
